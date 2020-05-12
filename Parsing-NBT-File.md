@@ -7,6 +7,7 @@ Tag<?> nbtTag = nbtInput.readTag();
 nbtInput.close();
 ```
 This will read `test.nbt` and turn it into a `Tag`.
+
 Most nbt files have a `CompoundTag` at their root. This is how to read a `CompoundTag` and retrieve a string
 called hotdogs:
 ```java
