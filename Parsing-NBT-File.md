@@ -9,7 +9,7 @@ nbtInput.close();
 This will read `test.nbt` and turn it into a `Tag`.
 
 Most nbt files have a `CompoundTag` at their root. This is how to read a `CompoundTag` and retrieve a string
-called hotdogs:
+called "hotdogs":
 ```java
 CompoundMap compoundMap = (CompoundMap) nbtTag.getValue();
 String hotdogsValue = (String) compoundMap.get("hotdogs").getValue();
